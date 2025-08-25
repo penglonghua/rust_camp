@@ -16,3 +16,17 @@ https://opencamp.ai/Rust/camp/S02/stage/0
 邀请榜 4-6名+完成项目，可以获得免费设备+ Rust 书籍一本 (人民邮件出版社)
 
 欢迎大家邀请朋友一起参加。一起学习，走得更远！
+
+
+
+## resouces
+
+核心软件
+我们用下列两个开源软件作为教材。请 fork 与 star
+
+基于 Rust 的嵌入式开源固件: https://github.com/second-state/echokit_box
+基于 Rust 的开源实时语音 AI 服务器:  https://github.com/second-state/echokit_server
+参考文献
+ESP32 团队写的 Rust SDK 开发参考文档： https://esp32.implrust.com/ 
+
+
